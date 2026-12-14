@@ -57,7 +57,7 @@ gem "yabeda-puma-plugin", "~> 0.9.0"
 gem "opentelemetry-sdk", "~> 1.13"
 gem "opentelemetry-exporter-otlp", "~> 0.37.0"
 gem "opentelemetry-instrumentation-rails", "~> 0.42.0"
-gem "opentelemetry-instrumentation-pg", "~> 0.37.1"
+gem "opentelemetry-instrumentation-pg", "~> 0.37.2"
 
 # Redis (docker-compose.yml `redis` service) for Rails.cache, and Kredis for typed Redis keys on models
 gem "redis", "~> 5.4"
